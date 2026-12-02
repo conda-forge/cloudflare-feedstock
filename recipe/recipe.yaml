@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: cloudflare
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cloudflare/cloudflare-${{ version }}.tar.gz
-  sha256: 3e1ac8f71f5098dc3541bfd77ae0d3abd710aebef48093021e7d37f6bb584ca0
+  sha256: 672ad748a498e3b2dc64aa3a8c370c858b3b44c913b994915bc83db0f0496bb3
 
 build:
   number: 0
